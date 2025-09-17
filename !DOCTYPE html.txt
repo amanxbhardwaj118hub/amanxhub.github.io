@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AmanX Hub</title>
+  <style>
+    body {font-family: Arial, sans-serif; margin:0; padding:0; background:#f4f4f4; text-align:center;}
+    header {background:#222; color:#fff; padding:40px;}
+    h1 {margin:0; font-size:2.5em;}
+    h2 {color:#444;}
+    nav a {margin:0 15px; text-decoration:none; color:#fff;}
+    section {padding:40px;}
+    footer {background:#222; color:#fff; padding:20px; margin-top:30px;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>AmanX Hub</h1>
+    <p>Services · Skills · Solutions</p>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Services</a>
+      <a href="#">Store</a>
+      <a href="#">Blog</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>Welcome to AmanX Hub</h2>
+    <p>All-in-one platform for Business Solutions, Freelancer Marketplace, Fresher Services, Tech Tricks & Ethical Cybersecurity.</p>
+  </section>
+
+  <section>
+    <h2>Contact Us</h2>
+    <p>📞 +91 9598224714</p>
+    <p>📧 amanxbhardwaj118@mail.com</p>
+  </section>
+
+  <footer>
+    <p>© 2025 AmanX Hub. All rights reserved.</p>
+  </footer>
+</body>
+</html>
